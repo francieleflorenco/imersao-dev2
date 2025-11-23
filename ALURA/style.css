@@ -1,0 +1,91 @@
+/* para alterar a fonte pode utilizar google fonts, faz import da url e depois alterara a linha font-family */
+
+body {
+    background-color: rgb(105, 175, 157); /* Define a cor de fundo do corpo da página */
+    font-family: 'calibri', sans-serif; /* Define a família da fonte para todo o documento */
+    margin: 0; /* Remove a margem padrão do corpo */
+    color: #343a40; /* Define a cor padrão do texto */
+}
+
+header {
+    display: flex; /* Habilita o layout flexbox para o cabeçalho */
+    justify-content: space-between; /* Distribui os itens com espaço entre eles */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    padding: 1rem 2rem; /* Adiciona preenchimento interno (1rem em cima/baixo, 2rem nas laterais) */
+    background-color: #0c549c; /* Define uma cor de fundo clara para o cabeçalho */
+    border-bottom: 1px solid #dee2e6; /* Adiciona uma borda na parte inferior */
+}
+
+.cabecalho__pesquisa input {
+    border: 1px solid #ccc; /* Define a borda do campo de pesquisa */
+    padding: 0.5rem; /* Adiciona preenchimento interno */
+    border-radius: 4px; /* Arredonda as bordas */
+    margin-trim: 1rem; /* Adiciona uma margem à (////////// direita */
+}
+
+.cabecalho__pesquisa button {
+    padding: 0.5rem 1rem; /* Adiciona preenchimento interno */
+    border: none; /* Remove a borda do botão */
+    background-color: #edf1f5; /* Define a cor de fundo do botão */
+    color: white; /* Define a cor do texto do botão */
+    border-radius: 4px; /* Arredonda as bordas */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar sobre o botão */
+}
+
+.cabecalho__pesquisa button:hover {
+    background-color: #0056b3; /* Escurece o botão ao passar o mouse */
+}
+
+.cabecalho__titulo {
+    margin: 0; /* Remove a margem do título */
+    font-size: 1.5rem; /* Define o tamanho da fonte do título */
+    color: #ffffff; /* Define a cor do texto do título */
+}
+
+.conteudo-principal {
+    padding: 2rem; /* Adiciona preenchimento interno na área principal */
+    max-width: 960px; /* Define uma largura máxima para o conteúdo */
+    margin: 0 auto; /* Centraliza o conteúdo principal na página */
+}
+
+.categorias {
+    background-color: #fff; /* Define a cor de fundo da seção de categorias */
+    padding: 1.5rem; /* Adiciona preenchimento interno */
+    border-radius: 8px; /* Arredonda as bordas da seção */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Adiciona uma sombra sutil */
+}
+
+.categorias__titulo {
+    border-bottom: 2px solid #0062ff; /* Adiciona uma linha azul abaixo do título */
+    padding-bottom: 0.5rem; /* Adiciona espaço abaixo do título */
+    margin-top: 0; /* Remove a margem superior */
+}
+
+.categorias__lista {
+    list-style: none; /* Remove os marcadores da lista */
+    padding: 0; /* Remove o preenchimento padrão da lista */
+}
+
+.categorias__item {
+    margin-bottom: 0.5rem; /* Adiciona espaço entre os itens da lista */
+}
+
+.categorias__item a {
+    text-decoration: none; /* Remove o sublinhado dos links */
+    color: #343a40; /* Define a cor do texto dos links */
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+.categorias__item a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+    color: #b1518d; /* Escurece a cor do link ao passar o mouse */
+}
+
+.rodape {
+    text-align: center; /* Centraliza o texto do rodapé */
+    padding: 1.5rem; /* Adiciona preenchimento interno */
+    margin-top: 2rem; /* Adiciona uma margem no topo */
+    background-color: #f8f9fa; /* Define a mesma cor de fundo do cabeçalho */
+    border-top: 1px solid #dee2e6; /* Adiciona uma borda no topo */
+    color: #6c757d; /* Define uma cor de texto mais suave */
+}
